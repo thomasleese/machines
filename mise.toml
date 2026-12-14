@@ -1,5 +1,5 @@
 [tools]
-ansible = { version = "13.5", pipx_args = "--include-deps --preinstall bcrypt==4.3.0 --preinstall passlib", uvx = "false" }
+ansible = { version = "13.5", pipx_args = "--include-deps --preinstall bcrypt==4.3.0 --preinstall passlib", uvx = "false", expose = [] }
 pipx = "1.11"
 python = "3.14"
 
