@@ -3,7 +3,7 @@
   hosts: macbookpro
   connection: local
   roles:
-    - role: 1password
+    - role: bitwarden
     - role: dotfiles
     - role: fish
     - role: jetbrains

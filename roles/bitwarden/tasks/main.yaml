@@ -1,0 +1,5 @@
+---
+- name: Install Bitwarden
+  community.general.homebrew_cask:
+    name: bitwarden
+    state: upgraded
